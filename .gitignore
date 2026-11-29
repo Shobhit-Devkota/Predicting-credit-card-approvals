@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Original big dataset downloads (keep out of git)
+data/*.zip
+data/*.xls
+data/*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (never push these!)
+.env
+*.key
+
+# NOTE: we DO keep data/*.csv and models/*.joblib so teammates can run the project
+# without retraining. If the model file becomes too big (>50MB) add it here.
