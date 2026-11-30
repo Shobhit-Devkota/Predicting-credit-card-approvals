@@ -1,0 +1,123 @@
+{
+  "best_model": "Gradient Boosting",
+  "numeric_features": [
+    "age",
+    "dependents",
+    "years_employed",
+    "monthly_income_npr",
+    "account_age_years",
+    "avg_monthly_balance_npr",
+    "existing_loans",
+    "existing_loan_emi_npr",
+    "late_payments_12m",
+    "credit_utilization",
+    "previous_default",
+    "credit_limit_requested_npr"
+  ],
+  "categorical_features": [
+    "gender",
+    "marital_status",
+    "education",
+    "district",
+    "owns_home",
+    "kyc_verified",
+    "employment_status",
+    "occupation",
+    "bank_name",
+    "account_type"
+  ],
+  "categories": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "marital_status": [
+      "Divorced",
+      "Married",
+      "Single"
+    ],
+    "education": [
+      "+2",
+      "Bachelor",
+      "Master",
+      "SEE/Below"
+    ],
+    "district": [
+      "Banke",
+      "Bhaktapur",
+      "Butwal",
+      "Chitwan",
+      "Dang",
+      "Dhanusha",
+      "Jhapa",
+      "Kaski",
+      "Kathmandu",
+      "Lalitpur",
+      "Makwanpur",
+      "Morang",
+      "Pokhara",
+      "Sindhuli",
+      "Sunsari"
+    ],
+    "owns_home": [
+      "No",
+      "Yes"
+    ],
+    "kyc_verified": [
+      "No",
+      "Yes"
+    ],
+    "employment_status": [
+      "Business Owner",
+      "Retired",
+      "Salaried",
+      "Self-Employed",
+      "Student",
+      "Unemployed"
+    ],
+    "occupation": [
+      "Agro Business",
+      "Banker",
+      "Consultant",
+      "Driver",
+      "Engineer",
+      "Farmer",
+      "Freelancer",
+      "Government Officer",
+      "IT Professional",
+      "Not Applicable",
+      "Nurse",
+      "Restaurant",
+      "Retail Shop",
+      "Teacher",
+      "Trading"
+    ],
+    "bank_name": [
+      "Everest Bank",
+      "Global IME Bank",
+      "Himalayan Bank",
+      "Machhapuchchhre Bank",
+      "NIC Asia Bank",
+      "Nabil Bank",
+      "Nepal Investment Mega Bank",
+      "Prabhu Bank",
+      "Sanima Bank",
+      "Siddhartha Bank"
+    ],
+    "account_type": [
+      "Current",
+      "Salary",
+      "Savings"
+    ]
+  },
+  "validation_scores": {
+    "Train Accuracy": 0.9386,
+    "Val Accuracy": 0.8856,
+    "Val Precision": 0.8495,
+    "Val Recall": 0.9062,
+    "Val F1": 0.8769,
+    "Val ROC-AUC": 0.9624
+  },
+  "test_roc_auc": 0.9740665918443695,
+  "test_accuracy": 0.9133333333333333
+}
